@@ -2,8 +2,8 @@
   {
     "id": 1,
     "name": "TechPro Laptop X1",
-    "price": 999,
-    "category": "laptop",
+    "price": 89999,
+    "category": "laptops",
     "description": "High-performance laptop with 16GB RAM and 512GB SSD. Perfect for coding and multitasking.",
     "features": [
       "16GB RAM",
@@ -17,8 +17,8 @@
   {
     "id": 2,
     "name": "BudgetBook Air",
-    "price": 450,
-    "category": "laptop",
+    "price": 37999,
+    "category": "laptops",
     "description": "Affordable and lightweight laptop for students and casual use.",
     "features": [
       "8GB RAM",
@@ -32,8 +32,8 @@
   {
     "id": 3,
     "name": "GamerBeast Z9",
-    "price": 1500,
-    "category": "laptop",
+    "price": 125999,
+    "category": "gaming",
     "description": "Ultimate gaming laptop with RTX 3060 and 144Hz screen.",
     "features": [
       "32GB RAM",
@@ -47,8 +47,8 @@
   {
     "id": 4,
     "name": "SoundMax Headphones",
-    "price": 199,
-    "category": "headphones",
+    "price": 16599,
+    "category": "audio",
     "description": "Noise-cancelling over-ear headphones with premium sound quality.",
     "features": [
       "Active Noise Cancellation",
@@ -61,8 +61,8 @@
   {
     "id": 5,
     "name": "SmartWatch Series 5",
-    "price": 299,
-    "category": "wearable",
+    "price": 24999,
+    "category": "wearables",
     "description": "Track your fitness and notifications with this sleek smartwatch.",
     "features": [
       "Heart Rate Monitor",
@@ -71,5 +71,455 @@
     ],
     "link": "https://www.amazon.com/s?k=smartwatch",
     "image": "https://placehold.co/600x400/1e293b/FFF?text=SmartWatch"
+  },
+  {
+    "id": 6,
+    "name": "iPhone 15 Pro",
+    "price": 134999,
+    "category": "phones",
+    "description": "Apple's flagship smartphone with A17 Pro chip and titanium design.",
+    "features": [
+      "A17 Pro Chip",
+      "48MP Camera",
+      "Titanium Design",
+      "USB-C"
+    ],
+    "link": "https://www.amazon.com/s?k=iphone+15+pro",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=iPhone+15+Pro"
+  },
+  {
+    "id": 7,
+    "name": "Samsung Galaxy S24 Ultra",
+    "price": 124999,
+    "category": "phones",
+    "description": "Samsung's most powerful phone with S Pen and AI features.",
+    "features": [
+      "Snapdragon 8 Gen 3",
+      "200MP Camera",
+      "S Pen Included",
+      "Galaxy AI"
+    ],
+    "link": "https://www.amazon.com/s?k=samsung+galaxy+s24",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Galaxy+S24"
+  },
+  {
+    "id": 8,
+    "name": "OnePlus 12",
+    "price": 64999,
+    "category": "phones",
+    "description": "Flagship killer with Hasselblad camera and fast charging.",
+    "features": [
+      "Snapdragon 8 Gen 3",
+      "100W Fast Charging",
+      "Hasselblad Camera",
+      "120Hz AMOLED"
+    ],
+    "link": "https://www.amazon.com/s?k=oneplus+12",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=OnePlus+12"
+  },
+  {
+    "id": 9,
+    "name": "Sony Alpha A7 IV",
+    "price": 219999,
+    "category": "cameras",
+    "description": "Full-frame mirrorless camera for professional photography and video.",
+    "features": [
+      "33MP Full Frame",
+      "4K 60fps Video",
+      "Real-time Eye AF",
+      "5-Axis Stabilization"
+    ],
+    "link": "https://www.amazon.com/s?k=sony+alpha+a7",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Sony+Alpha+A7"
+  },
+  {
+    "id": 10,
+    "name": "Canon EOS R6 Mark II",
+    "price": 199999,
+    "category": "cameras",
+    "description": "Versatile mirrorless camera with exceptional autofocus performance.",
+    "features": [
+      "24.2MP Full Frame",
+      "Up to 40fps",
+      "4K 60fps Video",
+      "In-Body IS"
+    ],
+    "link": "https://www.amazon.com/s?k=canon+eos+r6",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Canon+EOS+R6"
+  },
+  {
+    "id": 11,
+    "name": "GoPro Hero 12",
+    "price": 44999,
+    "category": "cameras",
+    "description": "Action camera for adventure enthusiasts and content creators.",
+    "features": [
+      "5.3K Video",
+      "HyperSmooth 6.0",
+      "Waterproof",
+      "HDR Photo"
+    ],
+    "link": "https://www.amazon.com/s?k=gopro+hero+12",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=GoPro+Hero+12"
+  },
+  {
+    "id": 12,
+    "name": "Instant Pot Pro Plus",
+    "price": 12999,
+    "category": "kitchen",
+    "description": "Multi-use pressure cooker with 10-in-1 functionality.",
+    "features": [
+      "10-in-1 Functions",
+      "Smart WiFi",
+      "6 Quart Capacity",
+      "App Control"
+    ],
+    "link": "https://www.amazon.com/s?k=instant+pot",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Instant+Pot"
+  },
+  {
+    "id": 13,
+    "name": "Philips Air Fryer XXL",
+    "price": 17999,
+    "category": "kitchen",
+    "description": "Healthy cooking with rapid air technology for crispy results.",
+    "features": [
+      "XXL Capacity",
+      "Fat Removal Technology",
+      "Digital Display",
+      "Keep Warm Function"
+    ],
+    "link": "https://www.amazon.com/s?k=philips+air+fryer",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Air+Fryer"
+  },
+  {
+    "id": 14,
+    "name": "Vitamix E310",
+    "price": 28999,
+    "category": "kitchen",
+    "description": "Professional-grade blender for smoothies and food prep.",
+    "features": [
+      "1.4L Container",
+      "Variable Speed",
+      "Self-Cleaning",
+      "Aircraft-Grade Blades"
+    ],
+    "link": "https://www.amazon.com/s?k=vitamix+blender",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Vitamix"
+  },
+  {
+    "id": 15,
+    "name": "Nike Air Max 270",
+    "price": 12995,
+    "category": "fashion",
+    "description": "Iconic lifestyle sneakers with Max Air cushioning.",
+    "features": [
+      "Max Air Heel Unit",
+      "Mesh Upper",
+      "Foam Midsole",
+      "Rubber Outsole"
+    ],
+    "link": "https://www.amazon.com/s?k=nike+air+max+270",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Nike+Air+Max"
+  },
+  {
+    "id": 16,
+    "name": "Ray-Ban Aviator Classic",
+    "price": 14990,
+    "category": "fashion",
+    "description": "Timeless aviator sunglasses with polarized lenses.",
+    "features": [
+      "Polarized Lenses",
+      "Metal Frame",
+      "UV Protection",
+      "Classic Design"
+    ],
+    "link": "https://www.amazon.com/s?k=ray+ban+aviator",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Ray-Ban+Aviator"
+  },
+  {
+    "id": 17,
+    "name": "Tommy Hilfiger Leather Wallet",
+    "price": 3999,
+    "category": "accessories",
+    "description": "Premium leather bifold wallet with multiple card slots.",
+    "features": [
+      "Genuine Leather",
+      "8 Card Slots",
+      "Bill Compartment",
+      "RFID Blocking"
+    ],
+    "link": "https://www.amazon.com/s?k=tommy+hilfiger+wallet",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=TH+Wallet"
+  },
+  {
+    "id": 18,
+    "name": "Dyson V15 Detect",
+    "price": 59999,
+    "category": "home",
+    "description": "Intelligent cordless vacuum with laser dust detection.",
+    "features": [
+      "Laser Dust Detection",
+      "LCD Screen",
+      "60 Min Runtime",
+      "HEPA Filtration"
+    ],
+    "link": "https://www.amazon.com/s?k=dyson+v15",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Dyson+V15"
+  },
+  {
+    "id": 19,
+    "name": "Philips Hue Starter Kit",
+    "price": 12999,
+    "category": "home",
+    "description": "Smart lighting system with voice control and app integration.",
+    "features": [
+      "3 Bulbs Included",
+      "16 Million Colors",
+      "Voice Control",
+      "Bridge Included"
+    ],
+    "link": "https://www.amazon.com/s?k=philips+hue",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Philips+Hue"
+  },
+  {
+    "id": 20,
+    "name": "Yonex Mavis 350",
+    "price": 1099,
+    "category": "sports",
+    "description": "Premium nylon shuttlecocks for badminton practice and games.",
+    "features": [
+      "6 Pack",
+      "Durable Nylon",
+      "Medium Speed",
+      "Cork Base"
+    ],
+    "link": "https://www.amazon.com/s?k=yonex+mavis+350",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Yonex+Shuttles"
+  },
+  {
+    "id": 21,
+    "name": "Fitbit Charge 6",
+    "price": 15999,
+    "category": "wearables",
+    "description": "Advanced fitness tracker with Google integration.",
+    "features": [
+      "Google Maps",
+      "YouTube Music",
+      "ECG App",
+      "7-Day Battery"
+    ],
+    "link": "https://www.amazon.com/s?k=fitbit+charge+6",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Fitbit+Charge+6"
+  },
+  {
+    "id": 22,
+    "name": "Bose QuietComfort Ultra",
+    "price": 32999,
+    "category": "audio",
+    "description": "Premium wireless headphones with spatial audio and world-class noise cancellation.",
+    "features": [
+      "Spatial Audio",
+      "CustomTune",
+      "24h Battery",
+      "Multipoint"
+    ],
+    "link": "https://www.amazon.com/s?k=bose+quietcomfort+ultra",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Bose+QC+Ultra"
+  },
+  {
+    "id": 23,
+    "name": "JBL Flip 6",
+    "price": 11999,
+    "category": "audio",
+    "description": "Portable Bluetooth speaker with powerful sound and water resistance.",
+    "features": [
+      "IP67 Waterproof",
+      "12h Playtime",
+      "PartyBoost",
+      "USB-C Charging"
+    ],
+    "link": "https://www.amazon.com/s?k=jbl+flip+6",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=JBL+Flip+6"
+  },
+  {
+    "id": 24,
+    "name": "Atomic Habits by James Clear",
+    "price": 599,
+    "category": "books",
+    "description": "The #1 New York Times bestseller on building good habits and breaking bad ones.",
+    "features": [
+      "Paperback",
+      "320 Pages",
+      "Self-Help",
+      "Bestseller"
+    ],
+    "link": "https://www.amazon.com/s?k=atomic+habits",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Atomic+Habits"
+  },
+  {
+    "id": 25,
+    "name": "The Psychology of Money",
+    "price": 499,
+    "category": "books",
+    "description": "Timeless lessons on wealth, greed, and happiness by Morgan Housel.",
+    "features": [
+      "Paperback",
+      "256 Pages",
+      "Finance",
+      "Bestseller"
+    ],
+    "link": "https://www.amazon.com/s?k=psychology+of+money",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Psychology+of+Money"
+  },
+  {
+    "id": 26,
+    "name": "PlayStation 5 Console",
+    "price": 54990,
+    "category": "gaming",
+    "description": "Next-gen gaming console with lightning-fast SSD and ray tracing.",
+    "features": [
+      "825GB SSD",
+      "4K 120Hz",
+      "Ray Tracing",
+      "DualSense Controller"
+    ],
+    "link": "https://www.amazon.com/s?k=playstation+5",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=PlayStation+5"
+  },
+  {
+    "id": 27,
+    "name": "Nintendo Switch OLED",
+    "price": 34999,
+    "category": "gaming",
+    "description": "Versatile gaming console for home and on-the-go play.",
+    "features": [
+      "7-inch OLED",
+      "64GB Storage",
+      "Enhanced Audio",
+      "Wide Stand"
+    ],
+    "link": "https://www.amazon.com/s?k=nintendo+switch+oled",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Switch+OLED"
+  },
+  {
+    "id": 28,
+    "name": "Logitech G Pro X Superlight",
+    "price": 13999,
+    "category": "gaming",
+    "description": "Ultra-lightweight wireless gaming mouse for esports.",
+    "features": [
+      "63g Weight",
+      "HERO 25K Sensor",
+      "70h Battery",
+      "Zero Additive PTFE"
+    ],
+    "link": "https://www.amazon.com/s?k=logitech+g+pro+superlight",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=G+Pro+Superlight"
+  },
+  {
+    "id": 29,
+    "name": "Maybelline Fit Me Foundation",
+    "price": 399,
+    "category": "beauty",
+    "description": "Lightweight foundation with natural finish for all skin types.",
+    "features": [
+      "Matte Finish",
+      "SPF 22",
+      "Oil-Free",
+      "18 Shades"
+    ],
+    "link": "https://www.amazon.com/s?k=maybelline+fit+me",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Maybelline+Fit+Me"
+  },
+  {
+    "id": 30,
+    "name": "MAC Ruby Woo Lipstick",
+    "price": 1950,
+    "category": "beauty",
+    "description": "Iconic matte red lipstick loved by makeup enthusiasts worldwide.",
+    "features": [
+      "Matte Finish",
+      "Long-Lasting",
+      "Retro Matte",
+      "Iconic Red"
+    ],
+    "link": "https://www.amazon.com/s?k=mac+ruby+woo",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=MAC+Ruby+Woo"
+  },
+  {
+    "id": 31,
+    "name": "iPad Pro 12.9 M2",
+    "price": 112999,
+    "category": "electronics",
+    "description": "Powerful tablet with M2 chip and stunning Liquid Retina XDR display.",
+    "features": [
+      "M2 Chip",
+      "12.9-inch Display",
+      "ProMotion",
+      "Apple Pencil Support"
+    ],
+    "link": "https://www.amazon.com/s?k=ipad+pro+m2",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=iPad+Pro+M2"
+  },
+  {
+    "id": 32,
+    "name": "Samsung Galaxy Tab S9+",
+    "price": 87999,
+    "category": "electronics",
+    "description": "Premium Android tablet with S Pen and AMOLED display.",
+    "features": [
+      "12.4-inch AMOLED",
+      "S Pen Included",
+      "Snapdragon 8 Gen 2",
+      "IP68 Water Resistant"
+    ],
+    "link": "https://www.amazon.com/s?k=galaxy+tab+s9",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Galaxy+Tab+S9"
+  },
+  {
+    "id": 33,
+    "name": "Nike Dri-FIT Running Shoes",
+    "price": 8495,
+    "category": "sports",
+    "description": "Lightweight running shoes with breathable mesh and responsive cushioning.",
+    "features": [
+      "Dri-FIT Technology",
+      "React Foam",
+      "Breathable Mesh",
+      "Rubber Outsole"
+    ],
+    "link": "https://www.amazon.com/s?k=nike+running+shoes",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Nike+Running"
+  },
+  {
+    "id": 34,
+    "name": "Decathlon Yoga Mat",
+    "price": 999,
+    "category": "sports",
+    "description": "Non-slip yoga mat with proper cushioning for comfortable practice.",
+    "features": [
+      "6mm Thickness",
+      "Non-Slip Surface",
+      "Easy to Clean",
+      "Carry Strap"
+    ],
+    "link": "https://www.amazon.com/s?k=yoga+mat",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=Yoga+Mat"
+  },
+  {
+    "id": 35,
+    "name": "Apple AirPods Pro 2",
+    "price": 24999,
+    "category": "audio",
+    "description": "Premium wireless earbuds with adaptive audio and USB-C charging.",
+    "features": [
+      "Active Noise Cancellation",
+      "Adaptive Audio",
+      "USB-C Case",
+      "6h Playtime"
+    ],
+    "link": "https://www.amazon.com/s?k=airpods+pro+2",
+    "image": "https://placehold.co/600x400/1e293b/FFF?text=AirPods+Pro+2"
   }
 ]

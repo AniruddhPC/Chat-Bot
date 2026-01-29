@@ -1,57 +1,68 @@
 :root {
-  --bg-color: #000000;
-  --chat-bg: #111111;
-  --primary-color: #dc2626; /* Red 600 */
-  --primary-hover: #b91c1c; /* Red 700 */
+  --bg-color: #0a0a0f;
+  --chat-bg: #111118;
+  --primary-color: #2563eb;
+  /* Blue 600 */
+  --primary-hover: #1d4ed8;
+  /* Blue 700 */
   --text-color: #f8fafc;
   --text-secondary: #94a3b8;
-  --accent-color: #991b1b; /* Red 800 */
-  --glass-bg: rgba(20, 20, 20, 0.85);
-  --glass-border: rgba(220, 38, 38, 0.2); /* Red tint border */
-  --shadow-lg: 0 10px 15px -3px rgba(220, 38, 38, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.5);
+  --accent-color: #3b82f6;
+  /* Blue 500 */
+  --glass-bg: rgba(15, 15, 25, 0.9);
+  --glass-border: rgba(37, 99, 235, 0.15);
+  --shadow-lg: 0 10px 40px -3px rgba(37, 99, 235, 0.15), 0 4px 20px -2px rgba(0, 0, 0, 0.5);
+  --gradient-primary: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
+  padding: 0;
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
-  background-color: var(--bg-color);
+  background: var(--bg-color);
+  background-image:
+    radial-gradient(ellipse at 20% 20%, rgba(37, 99, 235, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, rgba(30, 64, 175, 0.06) 0%, transparent 50%);
   color: var(--text-color);
   -webkit-font-smoothing: antialiased;
   min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  overflow: hidden;
 }
 
 #root {
   width: 100%;
-  max-width: 1200px;
-  padding: 2rem;
-  box-sizing: border-box;
+  height: 100vh;
+  padding: 0;
 }
 
 /* Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
 }
+
 ::-webkit-scrollbar-track {
   background: transparent;
 }
+
 ::-webkit-scrollbar-thumb {
   background: var(--text-secondary);
   border-radius: 4px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
   background: var(--primary-color);
 }
 
 /* Utilities */
 .glass-panel {
-  background: var(--glass-bg);
-  backdrop-filter: blur(12px);
-  border: 1px solid var(--glass-border);
-  border-radius: 1rem;
-  box-shadow: var(--shadow-lg);
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .btn {
